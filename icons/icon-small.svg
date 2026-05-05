@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff4d4d"/>
+      <stop offset="100%" stop-color="#ffb020"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="6" ry="6" fill="#0c0e13"/>
+  <path d="
+    M 3 15
+    C 3 8, 10 6, 16 6
+    C 22 6, 29 8, 29 15
+    C 29 22, 24 24, 20 23
+    C 18 23, 17 22, 16 19
+    C 15 22, 14 23, 12 23
+    C 8 24, 3 22, 3 15
+    Z
+  " fill="url(#brand)"/>
+  <ellipse cx="11" cy="15" rx="2.4" ry="3" fill="#0c0e13"/>
+  <ellipse cx="21" cy="15" rx="2.4" ry="3" fill="#0c0e13"/>
+</svg>

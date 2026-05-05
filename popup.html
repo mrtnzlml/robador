@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <img class="mark" src="icons/icon-128.png" width="34" height="34" alt="" />
+        <div class="titles">
+          <h1>Robador</h1>
+          <p class="tag">Grab every sound &amp; video on the page</p>
+        </div>
+      </div>
+      <button id="refresh" class="ghost" title="Rescan this tab">Rescan</button>
+    </header>
+
+    <div id="filters" class="filters" role="group" aria-label="Filter media">
+      <button data-filter="all" class="chip active" aria-pressed="true">All <span class="count" id="count-all">0</span></button>
+      <button data-filter="audio" class="chip" aria-pressed="false">Audio <span class="count" id="count-audio">0</span></button>
+      <button data-filter="video" class="chip" aria-pressed="false">Video <span class="count" id="count-video">0</span></button>
+      <button id="downloadAll" class="chip primary" disabled>Download all</button>
+    </div>
+
+    <div id="empty" class="empty" hidden>
+      <svg class="empty-icon" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="8"/>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+      <p id="empty-title">No audio or video detected yet.</p>
+      <p id="empty-hint" class="hint">Some sites only load media once you press play. Start the media, then hit <b>Rescan</b>.</p>
+    </div>
+
+    <ul id="list" class="list"></ul>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
